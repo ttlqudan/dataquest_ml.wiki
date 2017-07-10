@@ -9,4 +9,3 @@ dc_listings = pd.read_csv("dc_airbnb.csv")
 print( dc_listings.iloc[0] )
 ----
 ref: http://pandas.pydata.org/pandas-docs/version/0.17.0/generated/pandas.DataFrame.iloc.html
-    ```
