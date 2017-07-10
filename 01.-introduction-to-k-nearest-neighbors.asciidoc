@@ -31,3 +31,8 @@ dc_listings = pd.read_csv("dc_airbnb.csv")
 first_distance = abs(dc_listings.iloc[0]['accommodates'] - 3)
 print(first_distance)
 ----
+
+----
+dc_listings['distance'] = dc_listings['accommodates'].apply(lambda x: np.abs(x - comp_acc))
+print(dc_listings['distance'].value_counts())
+----
