@@ -36,3 +36,7 @@ print(first_distance)
 dc_listings['distance'] = dc_listings['accommodates'].apply(lambda x: np.abs(x - comp_acc))
 print(dc_listings['distance'].value_counts())
 ----
+
+
+
+python ref : https://datascienceschool.net/view-notebook/661128713b654edc928ecb455a826b1d/
