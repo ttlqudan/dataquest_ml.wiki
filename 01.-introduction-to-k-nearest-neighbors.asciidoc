@@ -1,11 +1,17 @@
+
+K-Nearest Neighbors : 
+0) 최근접점을 몇개 쓸지 정한다.
+1) 비슷한 리스트 찾기
+2) 비슷한 리스트가 얼마나 가까운지 정하기
+3) 각 리스트의 평균을 정한다. 
+
 step2. read and print data
 [source,python]
 ----    
 import pandas as pd
 
-dc_listings = pd.read_csv("dc_airbnb.csv")
-#dc_listings = DataFrame.iloc
+test_listings = pd.read_csv("test.csv")
 
-print( dc_listings.iloc[0] )
+print( test_listings.iloc[0] )
 ----
 ref: http://pandas.pydata.org/pandas-docs/version/0.17.0/generated/pandas.DataFrame.iloc.html
