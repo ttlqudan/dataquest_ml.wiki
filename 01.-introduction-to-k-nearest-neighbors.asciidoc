@@ -1,11 +1,12 @@
-    
+step2. read and print data
+[source,python]
+----    
 import pandas as pd
-
 
 dc_listings = pd.read_csv("dc_airbnb.csv")
 #dc_listings = DataFrame.iloc
 
 print( dc_listings.iloc[0] )
-
+----
 ref: http://pandas.pydata.org/pandas-docs/version/0.17.0/generated/pandas.DataFrame.iloc.html
     ```
