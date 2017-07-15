@@ -1,3 +1,5 @@
+<script src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=AM_HTMLorMML"></script>
+
 latexmath:[$x=\frac{x-\mu}{\sigma}$]
 
 asciimath:[`x=\frac{x-\mu}{\sigma}`]
