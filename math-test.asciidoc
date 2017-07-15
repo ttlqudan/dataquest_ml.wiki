@@ -10,3 +10,8 @@ latexmath:[V = s^3 = 10^{63} \text{m}^3]
 asciimath:[sqrt(4) = 2]
 
 $$`sqrt(4) = 2`$$
+
+[asciimath]
+++++
+sqrt(4) = 2
+++++
