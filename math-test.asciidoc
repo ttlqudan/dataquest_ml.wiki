@@ -19,3 +19,8 @@ sqrt(4) = 2
 
 stem:[sqrt(4) = 2]
 stem:[V = s^3 = 10^{63} \text{m}^3]
+
+[latexmath]
+++++
+x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
+++++
