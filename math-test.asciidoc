@@ -37,3 +37,7 @@ Some useful text! Formula for quadratic root:
 x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
 ++++
 stem:[a^2+b^2=c^2]
+
+asciimath:[sqrt(4) = 2]
+
+$$`sqrt(4) = 2`$$
