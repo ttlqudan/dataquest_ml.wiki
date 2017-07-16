@@ -24,3 +24,16 @@ stem:[V = s^3 = 10^{63} \text{m}^3]
 ++++
 x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
 ++++
+
+[stem]
+++++
+k_{n+1} = n^2 + k_n^2 - k_{n-1}
+++++
+
+Some useful text! Formula for quadratic root:
+
+[stem]
+++++
+x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
+++++
+stem:[a^2+b^2=c^2]
